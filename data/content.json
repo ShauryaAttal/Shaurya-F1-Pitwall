@@ -52,17 +52,17 @@
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-      "body": "Despite Max Verstappen\u2019s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors\u2019 championship.Lando Norris\u2019 ...",
-      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+      "body": "Formula 1\u2019s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship\u2019s entry rules.Speaking on Sunday mornin...",
+      "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-      "body": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.Lewis Hamilton and Charles Leclerc crossed the line sixth and sevent...",
-      "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "body": "Despite Max Verstappen\u2019s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors\u2019 championship.Lando Norris\u2019 ...",
+      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -85,7 +85,7 @@
       "valuePrefix": "Mercedes",
       "valueEm": "",
       "valueSuffix": "",
-      "sub": "734 points"
+      "sub": "736 points"
     },
     {
       "label": "Next Race",
@@ -109,7 +109,7 @@
     {
       "sym": "CON",
       "val": "MERCEDES",
-      "pts": "734 PTS"
+      "pts": "736 PTS"
     },
     {
       "sym": "LAST WIN",
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-06T21:43:40Z",
+    "lastUpdatedUtc": "2026-12-07T03:13:06Z",
     "source": "jolpica"
   },
   "nextRace": {
@@ -159,8 +159,8 @@
       "code": "RUS",
       "constructor": "Mercedes",
       "nationality": "BRI",
-      "points": 292,
-      "gapToLeader": 150
+      "points": 294,
+      "gapToLeader": 148
     },
     {
       "position": "4",
@@ -168,8 +168,8 @@
       "code": "NOR",
       "constructor": "McLaren",
       "nationality": "BRI",
-      "points": 286,
-      "gapToLeader": 156
+      "points": 284,
+      "gapToLeader": 158
     },
     {
       "position": "5",
@@ -231,7 +231,7 @@
       "position": "1",
       "name": "Mercedes",
       "nationality": "GER",
-      "points": 734,
+      "points": 736,
       "barPercent": 100
     },
     {
@@ -243,16 +243,16 @@
     },
     {
       "position": "3",
-      "name": "McLaren",
-      "nationality": "BRI",
-      "points": 486,
+      "name": "Red Bull",
+      "nationality": "AUS",
+      "points": 485,
       "barPercent": 66
     },
     {
       "position": "4",
-      "name": "Red Bull",
-      "nationality": "AUS",
-      "points": 485,
+      "name": "McLaren",
+      "nationality": "BRI",
+      "points": 484,
       "barPercent": 66
     },
     {
