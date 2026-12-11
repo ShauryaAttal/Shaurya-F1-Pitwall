@@ -28,12 +28,20 @@
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
+      "headline": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+      "body": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team.On Thursday ...",
+      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "number": "05",
+      "variant": "neutral",
+      "kicker": "Autosport",
       "headline": "Aston Martin confirms Wheatley as new F1 team principal",
       "body": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin\u2019s new team principal.Autosport reveal...",
       "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "Perez to end F1 career in 2029: \"This is my last chapter\"",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "FIA WMSC approves F1's return to V8s in 2030",
-      "body": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA\u2019s World Motor Sport Council has ratified a set of proposals agreed between t...",
-      "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Gianpiero Lambiase on what he will miss most about \u201crelentless\u201d Max Verstappen",
-      "body": "Eleven seasons, four consecutive drivers\u2019 championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactl...",
-      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
+      "body": "McLaren is not just recruiting a championship-winning strategist when Gianpiero Lambiase arrives in Woking; it is bringing in a decade of frontline intelligence on how Max Verstapp...",
+      "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
-      "body": "Kimi Antonelli leaves 2026 with Formula 1\u2019s drivers\u2019 championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next year....",
-      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
+      "body": "Lewis Hamilton has claimed that Ferrari would have become world champions in the 2026 Formula 1 season if it boasted a power unit like Mercedes.The Silver Arrows secured its ninth ...",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-10T20:44:33Z",
+    "lastUpdatedUtc": "2026-12-11T10:49:51Z",
     "source": "jolpica"
   },
   "nextRace": {
