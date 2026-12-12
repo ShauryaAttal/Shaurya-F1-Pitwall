@@ -4,12 +4,20 @@
       "number": "01",
       "variant": "neutral",
       "kicker": "BBC F1",
+      "headline": "FIA rejects McLaren bid to overturn Norris penalty",
+      "body": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "number": "02",
+      "variant": "neutral",
+      "kicker": "BBC F1",
       "headline": "FIA orders Russia to close offices in occupied Ukraine",
       "body": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "number": "02",
+      "number": "03",
       "variant": "neutral",
       "kicker": "BBC F1",
       "headline": "Wheatley to become Aston Martin team principal",
@@ -17,52 +25,44 @@
       "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "number": "03",
-      "variant": "neutral",
-      "kicker": "BBC F1",
-      "headline": "McLaren to use new footage in \u00a37.7m appeal",
-      "body": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
-      "headline": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-      "body": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team.On Thursday ...",
-      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "headline": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+      "body": "Oliver Bearman\u2019s 10th-place finish in Abu Dhabi wrapped up Haas\u2019s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' champ...",
+      "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "number": "05",
       "variant": "neutral",
       "kicker": "Autosport",
-      "headline": "Aston Martin confirms Wheatley as new F1 team principal",
-      "body": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin\u2019s new team principal.Autosport reveal...",
-      "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "headline": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+      "body": "The Formula 1 season is particularly long these days \u2013 far too long according to many drivers \u2013 but that does not stop some of them from venturing outside the pinnacle of motorspor...",
+      "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
-      "headline": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-      "body": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract.Ahead of this y...",
-      "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "headline": "McLaren questions consistency in response to rejected right of review",
+      "body": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions ...",
+      "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Colton Herta closes the door on Formula 1 and embraces a \u2018fresh start\u2019 with Penske Indy 500 shot",
-      "body": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske\u2019s fourth entry in the 2027 Indianapoli...",
-      "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Why Isack Hadjar says he didn\u2019t enjoy racing before Formula 1: \u201cFrustration, pain, tears\u201d",
+      "body": "Most Formula 1 drivers look back on their karting and feeder-series years with nostalgia. Isack Hadjar is not one of them.On Anas Bukhash\u2019s #ABtalks podcast, the 22-year-old Red Bu...",
+      "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase\u2019s successful partnership",
-      "body": "Former Haas Formula 1 team principal Guenther Steiner believes Gianpiero Lambiase lasted so long as Max Verstappen's race engineer because he knew how to involve the four-time worl...",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+      "body": "1997 Formula 1 champion Jacques Villeneuve believes Lewis Hamilton has spent the final races of 2026 taking control of Ferrari from Charles Leclerc.The seven-time champion finished...",
+      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-12T04:01:58Z",
+    "lastUpdatedUtc": "2026-12-12T19:59:04Z",
     "source": "jolpica"
   },
   "nextRace": {
