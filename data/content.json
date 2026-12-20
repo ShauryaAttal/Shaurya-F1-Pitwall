@@ -28,12 +28,20 @@
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
+      "headline": "F1 2027 pre-season testing: All dates, details and key information",
+      "body": "It is the traditional curtain-raiser to motorsport\u2019s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time.Dr...",
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "number": "05",
+      "variant": "neutral",
+      "kicker": "Autosport",
       "headline": "Cadillac opens factory for F1 2030 V8 engines",
       "body": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engin...",
       "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "Key Ferrari F1 engineer Togninalli departs Maranello",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "body": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era.The Silver Arrows dominated its way to ...",
-      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-      "body": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force\u2019s Viper Demonstration Team ahead of October\u2019s United States Grand ...",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+      "body": "Even amid Formula 1\u2019s most lopsided campaign, one wild statistic still slips past most fans.Reflecting on a decade together during their farewell episode of Red Bull Racing\u2019s Talki...",
+      "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Three things Ferrari\u2019s CEO wants the Scuderia to improve on in 2027",
-      "body": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need to follow from ...",
-      "url": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
+      "body": "With Ferrari searching for a permanent leader after Fred Vasseur\u2019s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target....",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-20T11:59:15Z",
+    "lastUpdatedUtc": "2026-12-20T17:12:27Z",
     "source": "jolpica"
   },
   "nextRace": {
