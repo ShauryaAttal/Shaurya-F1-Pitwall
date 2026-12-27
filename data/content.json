@@ -28,12 +28,20 @@
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
+      "headline": "Verstappen seriously considered F1 retirement in 2026",
+      "body": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.The Dutchm...",
+      "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "number": "05",
+      "variant": "neutral",
+      "kicker": "Autosport",
       "headline": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
       "body": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.Firstly, ther...",
       "url": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
-      "body": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers\u2019 and constructors\u2019 titles struggled in Formula 1\u2019s new e...",
-      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "The one aspect of F1's rule change that hasn't been as bad as feared",
-      "body": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.Firstly, ther...",
-      "url": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "F1 2026 recap: Audi\u2019s solid if unspectacular debut season",
+      "body": "Audi\u2019s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.The German marque forced itself into mak...",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Bernie Collins credits Laurent Mekies with transforming Red Bull\u2019s fortunes",
-      "body": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial priz...",
-      "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+      "body": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.The Dutchm...",
+      "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-27T09:59:18Z",
+    "lastUpdatedUtc": "2026-12-27T16:54:32Z",
     "source": "jolpica"
   },
   "nextRace": {
