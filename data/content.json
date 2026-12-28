@@ -4,12 +4,20 @@
       "number": "01",
       "variant": "neutral",
       "kicker": "BBC F1",
+      "headline": "Horner in the running to be Ferrari team boss",
+      "body": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "number": "02",
+      "variant": "neutral",
+      "kicker": "BBC F1",
       "headline": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
       "body": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "number": "02",
+      "number": "03",
       "variant": "neutral",
       "kicker": "BBC F1",
       "headline": "Ferrari fire head of track engineering Togninalli",
@@ -17,15 +25,15 @@
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "number": "03",
+      "number": "04",
       "variant": "neutral",
-      "kicker": "BBC F1",
-      "headline": "The Chequered Flag Podcast",
-      "body": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss"
+      "kicker": "Autosport",
+      "headline": "The crucial lesson Perez didn\u2019t expect to learn at Cadillac",
+      "body": "\u201cIt\u2019s better to be alone than in bad company,\u201d a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard an...",
+      "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "04",
+      "number": "05",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "The factors behind Red Bull's slow start to F1 2026",
@@ -33,7 +41,7 @@
       "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "Verstappen seriously considered F1 retirement in 2026",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
-      "body": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.Firstly, ther...",
-      "url": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "The three factors behind Red Bull's slow start to F1 2026",
-      "body": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers\u2019 favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this ye...",
-      "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+      "body": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies follow...",
+      "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Jody Scheckter questions Lewis Hamilton\u2019s joy for racing - and explains why he skips F1 grids",
-      "body": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the exact oppo...",
-      "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+      "body": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start mea...",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-28T09:36:27Z",
+    "lastUpdatedUtc": "2026-12-28T20:41:56Z",
     "source": "jolpica"
   },
   "nextRace": {
