@@ -28,12 +28,20 @@
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
+      "headline": "\"Then I'm like the Pogacar of F1\" \u2013 Verstappen jokes about yo-yo racing in 2026",
+      "body": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy manageme...",
+      "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "number": "05",
+      "variant": "neutral",
+      "kicker": "Autosport",
       "headline": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
       "body": "The 2027 season marks the 50th anniversary of one of F1's oldest teams.Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live.Williams is...",
       "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "The crucial lesson Perez didn\u2019t expect to learn at Cadillac",
-      "body": "\u201cIt\u2019s better to be alone than in bad company,\u201d a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard an...",
-      "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Bruno Senna on missing out on Brawn\u2019s title-winning F1 seat: \u201cYou have to take the gambles\u201d",
-      "body": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship.After finishing as runner-up in GP2 in 20...",
-      "url": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+      "body": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regul...",
+      "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-      "body": "The 2027 season marks the 50th anniversary of one of F1's oldest teams.Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live.Williams is...",
-      "url": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "\"Then I'm like the Pogacar of F1\" \u2013 Max Verstappen jokes about yo-yo racing in 2026",
+      "body": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy manageme...",
+      "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-29T12:13:30Z",
+    "lastUpdatedUtc": "2026-12-29T20:20:53Z",
     "source": "jolpica"
   },
   "nextRace": {
