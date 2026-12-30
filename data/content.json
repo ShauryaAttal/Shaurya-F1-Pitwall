@@ -28,12 +28,20 @@
       "number": "04",
       "variant": "neutral",
       "kicker": "Autosport",
+      "headline": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "body": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke abo...",
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "number": "05",
+      "variant": "neutral",
+      "kicker": "Autosport",
       "headline": "\"Then I'm like the Pogacar of F1\" \u2013 Verstappen jokes about yo-yo racing in 2026",
       "body": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy manageme...",
       "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "05",
+      "number": "06",
       "variant": "neutral",
       "kicker": "Autosport",
       "headline": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
@@ -41,28 +49,20 @@
       "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "number": "06",
-      "variant": "neutral",
-      "kicker": "Autosport",
-      "headline": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
-      "body": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies follow...",
-      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
       "number": "07",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "How Formula 1's drivers spent Christmas during the winter shutdown",
-      "body": "With Formula 1\u2019s factories locked down under the FIA\u2019s mandatory 24 December\u20131 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid ...",
-      "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses\u2019 2026 vote",
+      "body": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark.In For...",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     },
     {
       "number": "08",
       "variant": "neutral",
       "kicker": "Motorsport.com",
-      "headline": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
-      "body": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regul...",
-      "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+      "headline": "\"We were on the floor, but got back up again\" \u2013 Franco Colapinto on Baku clash and F1 2026",
+      "body": "Although the 2026 Formula 1 season has been a roller coaster ride for many \u2013 not least because of all the debate surrounding the new regulations \u2013 that certainly applies to Franco ...",
+      "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
     }
   ],
   "stats": [
@@ -123,7 +123,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-30T08:32:19Z",
+    "lastUpdatedUtc": "2026-12-30T16:54:35Z",
     "source": "jolpica"
   },
   "nextRace": {
