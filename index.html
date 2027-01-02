@@ -952,7 +952,7 @@ body {
   <div class="hero-top">
     <div class="brand-eyebrow">
       <span class="checker-flag"></span>
-    <span>Personal Edition - F1 2026</span>
+    <span id="edition">Personal Edition - F1 2026</span>
     </div>
     <div class="brand-right">
       <div class="greeting" id="greeting">Good morning, Shaurya</div>
@@ -1059,7 +1059,7 @@ body {
       <div class="col-head">
         <div class="col-num">§ 01</div>
         <div class="col-name">Drivers' <em>Championship</em></div>
-        <div class="col-sub">Top 10 · Live Standings</div>
+        <div class="col-sub" id="driverSummary">Top 10 · Standings</div>
       </div>
       <div id="driversGrid"></div>
     </div>
@@ -1068,7 +1068,7 @@ body {
       <div class="col-head">
         <div class="col-num">§ 02</div>
         <div class="col-name">Constructors' <em>Cup</em></div>
-        <div class="col-sub">All Teams · Live Standings</div>
+        <div class="col-sub" id="teamSummary">All Teams · Standings</div>
       </div>
       <div id="constructorsGrid"></div>
     </div>
@@ -1422,6 +1422,10 @@ body {
       nameEl.innerHTML = noGp ? `${noGp} <em>Grand Prix</em>` : raceName;
     }
 
+    if (raceName === 'TBA') {
+      nameEl.textContent = 'To be announced';
+      document.querySelector('.countdown-label').textContent = 'Awaiting schedule';
+    }
     if (circuitEl) circuitEl.textContent = nextRace.circuit || 'TBA';
     if (countryEl) countryEl.textContent = titleCase(nextRace.country || 'TBA');
     if (raceFlagEl) {
@@ -1475,6 +1479,14 @@ body {
       return response.json();
     })
     .then((data) => {
+      const { season, final } = data.meta;
+      document.title = `Shaurya's Pit Wall - F1 ${season}`;
+      document.getElementById('edition').textContent = `Personal Edition - F1 ${season}`;
+      document.querySelector('.live-badge').textContent = final ? 'Offseason' : 'Live Edition';
+      document.getElementById('driverSummary').textContent =
+        `Top 10 · ${season} ${final ? 'Final' : 'Live'} Standings`;
+      document.getElementById('teamSummary').textContent =
+        `All Teams · ${season} ${final ? 'Final' : 'Live'} Standings`;
       renderNews(data.news);
       renderStats(data.stats);
       renderDrivers(data.drivers);
